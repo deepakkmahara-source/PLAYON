@@ -5,7 +5,6 @@ import android.app.Activity
 import android.os.Bundle
 import android.graphics.Color
 import android.view.Gravity
-import android.view.ViewGroup
 import android.widget.*
 import android.text.InputType
 
@@ -41,7 +40,7 @@ class MainActivity : Activity() {
         val search = EditText(this).apply {
             hint = "Paste a YouTube video link"
             textSize = 15f
-            singleLine = true
+            isSingleLine = true
             inputType = InputType.TYPE_TEXT_VARIATION_URI
             setPadding(16, 14, 16, 14)
             setBackgroundColor(Color.WHITE)
@@ -70,6 +69,7 @@ class MainActivity : Activity() {
             ) {
                 message.text =
                     "YouTube video selected. Playback will use the official YouTube player."
+
                 Toast.makeText(
                     this,
                     "Video link accepted",
